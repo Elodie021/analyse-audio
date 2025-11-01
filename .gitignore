@@ -1,0 +1,14 @@
+# Dossiers à ignorer
+data/
+outputs/
+
+# Fichiers temporaires
+*.csv
+*.zip
+*.wav
+*.mp3
+__pycache__/
+.ipynb_checkpoints/
+
+# Notebooks temporaires
+*.ipynb_checkpoints/
